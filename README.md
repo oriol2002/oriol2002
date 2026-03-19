@@ -3,8 +3,7 @@
 
 [![Oriol's GitHub stats](https://github-readme-stats.vercel.app/api?username=oriol2002&show_icons=true&theme=radical&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 
-🚀 **Estudiant Ciberseguretat** (INCIBE 250h + Grau Superior Xarxes @ IOC)  
-📱 Desenvolupador apps **mobilitat urbana** i esports.
+📱 Desenvolupador apps **Espai public**, esports i altres
 
 ## 🛤️ Projectes destacats
 - 🔒 **App Mobilitat Tortosa** *(privat)*: Reports, maps GPS, inventari EV, Firebase RLS
