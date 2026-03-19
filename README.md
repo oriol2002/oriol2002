@@ -1,5 +1,5 @@
 <div align="center">
-# Hola! 👋 Sóc **Oriol**, Responsable de Mobilitat @ Ajuntament de Tortosa
+# Hola!
 
 [![Oriol's GitHub stats](https://github-readme-stats.vercel.app/api?username=oriol2002&show_icons=true&theme=radical&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 
